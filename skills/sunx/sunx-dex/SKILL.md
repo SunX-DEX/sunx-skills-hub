@@ -80,8 +80,6 @@ Complete API endpoints for SunX DEX. All endpoints use base URL `https://api.sun
 ### Wallet
 | Endpoint | Description | Required | Optional | Authentication |
 |----------|-------------|----------|----------|----------------|
-| POST `/sapi/v1/sunx/dw/withdraw/apply` | Create a Withdraw Request | address, amount, currency, chain, fee | addr_tag | Yes |
-| POST `/sapi/v1/sunx/dw/withdraw/confirm` | Confirm a Withdraw Request | withdraw_id, code | None | Yes |
 | GET `/sapi/v1/sunperp/dw/query/deposit-withdraw` | Get Deposit & Withdraw records | type | currency, from, size, direct | Yes |
 
 ---
@@ -145,13 +143,9 @@ Complete API endpoints for SunX DEX. All endpoints use base URL `https://api.sun
 * **size**: Number of records to return
 
 #### Wallet Parameters
-* **address**: Withdrawal address
-* **amount**: Withdrawal amount
 * **currency**: Currency code (e.g., USDT, BTC)
 * **chain**: Blockchain network (e.g., TRX for TRON)
 * **fee**: Withdrawal fee
-* **addr_tag**: Address tag (optional, for some currencies)
-* **withdraw_id**: Withdrawal request ID
 * **code**: Verification code for withdrawal confirmation
 
 ### Enums
